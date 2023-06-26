@@ -14,7 +14,7 @@
 
 ## Beskrivelse
 
-## Teori
+## Uge 1 Teori
 ### Types (klasse programmering) : 
 1. Class
 2. Model klasse
@@ -39,6 +39,14 @@ d. Metoder
 3. Interface
 4. Records
 5. Generics
+
+### Kode kommentering.
+### Debug Vsiual Studio
+
+## Uge 2 Teori
+1. Arrays vs. Generic List 
+2. Multidemsionel array 
+3. Queries af array og lister med loop/conditions
 
 ## Opgaver og Eksempler
 
