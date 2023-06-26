@@ -14,4 +14,4 @@
 
 ### [Clientside Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Clientside-Programmering)
 
-### Netværk
+### [Netværk](https://github.com/Loxtech/H1Opsamling/wiki/Netv%C3%A6rk)
