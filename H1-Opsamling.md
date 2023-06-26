@@ -6,7 +6,7 @@
 
 ### [Grundlæggende Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Grundl%C3%A6ggende-Programmering)
 
-### Database Programmering
+### [Database Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Database-Programmering)
 
 ### OOP
 
