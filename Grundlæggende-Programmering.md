@@ -21,11 +21,11 @@ Types (klasse programmering) :
 3. Datatyper
 4. Modifiers
 5. Identifiers
-6. Members
-a. Constructor
-b. Fields/properties
-c. Konstanter
-d. Metoder
+6. Members  
+a. Constructor  
+b. Fields/properties  
+c. Konstanter  
+d. Metoder  
 7.Static
 
 •GitHub
