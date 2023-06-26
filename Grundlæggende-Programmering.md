@@ -1,5 +1,3 @@
-# Grundlæggende Programmering
-
 ## Målpinde
 1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
 2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
