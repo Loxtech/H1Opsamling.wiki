@@ -10,7 +10,7 @@
 
 ### [OOP](https://github.com/Loxtech/H1Opsamling/wiki/OOP)
 
-### Computerteknologi
+### [Computerteknologi](https://github.com/Loxtech/H1Opsamling/wiki/Computerteknologi)
 
 ### Clientside Programmering
 
