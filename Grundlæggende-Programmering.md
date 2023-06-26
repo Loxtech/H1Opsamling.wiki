@@ -14,4 +14,24 @@
 
 ## Beskrivelse
 
+## Teori
+Types (klasse programmering) : 
+ -class
+•Model klasse
+•Datatyper
+•Modifiers
+•Identifiers
+•Members
+•Constructor
+•Fields/properties
+•Konstanter
+•Metoder
+•Static
+
+•GitHub
+•Source control
+•Push, Pull, Commit
+•branching
+
 ## Opgaver og Eksempler
+
