@@ -2,16 +2,16 @@
 
 ## Fag
 
-### [Studieteknik](https://github.com/Loxtech/H1Opsamling/wiki/Studieteknik)
+### [1 Studieteknik](https://github.com/Loxtech/H1Opsamling/wiki/Studieteknik)
 
-### [Grundlæggende Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Grundl%C3%A6ggende-Programmering)
+### [2 Grundlæggende Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Grundl%C3%A6ggende-Programmering)
 
-### [Database Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Database-Programmering)
+### [3 Database Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Database-Programmering)
 
-### [OOP](https://github.com/Loxtech/H1Opsamling/wiki/OOP)
+### [4 OOP](https://github.com/Loxtech/H1Opsamling/wiki/OOP)
 
-### [Computerteknologi](https://github.com/Loxtech/H1Opsamling/wiki/Computerteknologi)
+### [5 Computerteknologi](https://github.com/Loxtech/H1Opsamling/wiki/Computerteknologi)
 
-### [Clientside Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Clientside-Programmering)
+### [6 Clientside Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Clientside-Programmering)
 
-### [Netværk](https://github.com/Loxtech/H1Opsamling/wiki/Netv%C3%A6rk)
+### [7 Netværk](https://github.com/Loxtech/H1Opsamling/wiki/Netv%C3%A6rk)
