@@ -1,5 +1,3 @@
-# Clientside Programmering
-
 ## Målpinde
 1. Lærlingen kan foretage grundlæggende web-programmering med HTML, CSS og Bootstrap framework, samt programmering af webapplikationer med JavaScript og jQuery, hvor målet er kommunikation med et backend Web API.
 Lærlingen kan foretage grundlæggende web-programmering med HTML, CSS og Bootstrap framework, samt programmering af webapplikationer med JavaScript og jQuery, hvor målet er kommunikation med et backend Web API.
