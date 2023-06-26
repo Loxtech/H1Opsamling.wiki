@@ -4,7 +4,7 @@
 
 ### [Studieteknik](https://github.com/Loxtech/H1Opsamling/wiki/Studieteknik)
 
-### Grundlæggende Programmering
+### [Grundlæggende Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Grundl%C3%A6ggende-Programmering)
 
 ### Database Programmering
 
