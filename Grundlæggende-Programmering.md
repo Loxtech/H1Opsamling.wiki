@@ -15,7 +15,7 @@
 ## Beskrivelse
 
 ## Uge 1 Teori
-### Types (klasse programmering) : 
+### Types (klasse programmering)
 1. Class
 2. Model klasse
 3. Datatyper
