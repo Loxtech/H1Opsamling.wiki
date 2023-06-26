@@ -2,7 +2,7 @@
 
 ## Fag
 
-### Studieteknik
+### [Studieteknik](https://github.com/Loxtech/H1Opsamling/wiki/Studieteknik)
 
 ### Grundlæggende Programmering
 
