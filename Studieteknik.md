@@ -4,5 +4,6 @@
 3. Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en erhvervsuddannelse, og omsætte disse til korte foredrag, essays og/eller artikler
 
 ## Beskrivelse
+I studieteknik var der fokus på at lære kendskab til github's Wiki funktion, samt bogen _xx_ af Thomas Frank
 
 ## Opgaver og Eksempler
