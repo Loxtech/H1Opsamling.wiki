@@ -10,3 +10,4 @@ I studieteknik var der fokus på at stifte kendskab til github's Wiki funktion, 
 1. [Opgave: Studieteknik Wiki](https://github.com/Loxtech/Studieteknik/wiki)
 2. [Studieteknik Gruppe 3 Præsentation](https://github.com/Loxtech/H1Opsamling/files/11868019/Studieteknik.Gruppe.3.pdf)
 3. [Præsentations Video](https://www.youtube.com/watch?v=1LPw7AEzk6M)
+4. [Project Board](https://github.com/users/Loxtech/projects/1)
