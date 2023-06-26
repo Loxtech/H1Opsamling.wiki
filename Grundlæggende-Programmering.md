@@ -16,17 +16,17 @@
 
 ## Teori
 Types (klasse programmering) : 
- -class
-•Model klasse
-•Datatyper
-•Modifiers
-•Identifiers
-•Members
-•Constructor
-•Fields/properties
-•Konstanter
-•Metoder
-•Static
+1. class
+2. Model klasse
+3. Datatyper
+4. Modifiers
+5. Identifiers
+6. Members
+a. Constructor
+b. Fields/properties
+c. Konstanter
+d. Metoder
+7.Static
 
 •GitHub
 •Source control
