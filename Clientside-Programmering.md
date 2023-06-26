@@ -8,3 +8,7 @@
 7. Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.
 8. Lærlingen kan anvende Box modellen.
 9. Lærlingen kan udvikle responsive websider, evt. ved hjælp af et CSS/JavaScript framework.
+
+## Beskrivelse
+
+## Opgaver og Eksempler
