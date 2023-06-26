@@ -12,6 +12,6 @@
 
 ### [Computerteknologi](https://github.com/Loxtech/H1Opsamling/wiki/Computerteknologi)
 
-### Clientside Programmering
+### [Clientside Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Clientside-Programmering)
 
 ### Netværk
