@@ -8,7 +8,7 @@
 
 ### [Database Programmering](https://github.com/Loxtech/H1Opsamling/wiki/Database-Programmering)
 
-### OOP
+### [OOP](https://github.com/Loxtech/H1Opsamling/wiki/OOP)
 
 ### Computerteknologi
 
