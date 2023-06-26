@@ -7,3 +7,7 @@
 6. Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.
 7. Eleven kan oprette og slette en database.
 8. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
+
+## Beskrivelse
+
+## Opgaver og Eksempler
