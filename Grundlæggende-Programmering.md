@@ -15,23 +15,30 @@
 ## Beskrivelse
 
 ## Teori
-Types (klasse programmering) : 
+### Types (klasse programmering) : 
 1. Class
 2. Model klasse
 3. Datatyper
 4. Modifiers
 5. Identifiers
-6. Members  
+6. _Members_  
 a. Constructor  
 b. Fields/properties  
 c. Konstanter  
 d. Metoder  
 7. Static
 
-•GitHub
-•Source control
-•Push, Pull, Commit
-•branching
+### GitHub
+1. Source control
+2. Push, Pull, Commit
+3. Branching
+
+### Custom types
+1. Struct
+2. Enum
+3. Interface
+4. Records
+5. Generics
 
 ## Opgaver og Eksempler
 
