@@ -16,7 +16,7 @@
 
 ## Teori
 Types (klasse programmering) : 
-1. class
+1. Class
 2. Model klasse
 3. Datatyper
 4. Modifiers
@@ -26,7 +26,7 @@ a. Constructor
 b. Fields/properties  
 c. Konstanter  
 d. Metoder  
-7.Static
+7. Static
 
 •GitHub
 •Source control
