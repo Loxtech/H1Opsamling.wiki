@@ -13,6 +13,7 @@
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
 ## Beskrivelse
+Grundlæggende programmering gik ud på at stifte kendskab til de basale former for programmering i C#. De basale termer er listet under Teori. Vi sluttet hver uge med en Case opgave som skulle sammensætte store dele af ugens teori i en opgave.
 
 ## Uge 1 Teori
 ### Types (klasse programmering)
