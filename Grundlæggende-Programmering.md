@@ -50,6 +50,22 @@ d. Metoder
 3. Queries af array og lister med loop/conditions
 
 ## Opgaver og Eksempler
+'''csharp
+internal class Bil
+{
+    public string? mærke;
+    public string? model;
+    public int årgang;
+    public string? sidstSynet;
+    public Bil(string? Mærke, string? Model, int Årgang, string? SidstSynet)
+    {
+        mærke = Mærke;
+        model = Model;
+        årgang = Årgang;
+        sidstSynet = SidstSynet;
+    }
+}
+'''
 ### Case 1
 https://github.com/Loxtech/BilSynTjekker
 ### Case 2
