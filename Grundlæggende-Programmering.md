@@ -50,4 +50,7 @@ d. Metoder
 3. Queries af array og lister med loop/conditions
 
 ## Opgaver og Eksempler
-
+### Case 1
+https://github.com/Loxtech/BilSynTjekker
+### Case 2
+https://github.com/Loxtech/TecSearchApp
