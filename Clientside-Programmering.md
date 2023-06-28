@@ -13,7 +13,6 @@
 
 ## Opgaver og Eksempler
 [Afsluttende Opgave](https://github.com/Loxtech/H1Opsamling/files/11892868/theBandAfsluttendeOpg.pdf)
-
 ## css
 <details>
 <summary>style</summary>
