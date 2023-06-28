@@ -10,6 +10,7 @@
 9. Lærlingen kan udvikle responsive websider, evt. ved hjælp af et CSS/JavaScript framework.
 
 ## Beskrivelse
+Clientside Programmering handlede om at lave en hjemmeside ved hjælp af både html og css til styling
 
 ## Opgaver og Eksempler
 [Afsluttende Opgave](https://github.com/Loxtech/H1Opsamling/files/11892868/theBandAfsluttendeOpg.pdf)
