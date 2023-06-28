@@ -50,7 +50,7 @@ d. Metoder
 3. Queries af array og lister med loop/conditions
 
 ## Opgaver og Eksempler
-'''csharp
+´´´csharp
 internal class Bil
 {
     public string? mærke;
@@ -65,7 +65,7 @@ internal class Bil
         sidstSynet = SidstSynet;
     }
 }
-'''
+´´´
 ### Case 1
 https://github.com/Loxtech/BilSynTjekker
 ### Case 2
