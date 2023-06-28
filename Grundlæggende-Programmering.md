@@ -50,6 +50,9 @@ d. Metoder
 3. Queries af array og lister med loop/conditions
 
 ## Opgaver og Eksempler
+### Case 1 github
+https://github.com/Loxtech/BilSynTjekker
+### Case 1 Eksempler
 ```csharp
 internal class Bil
 {
@@ -141,7 +144,35 @@ public static bool FejlTjek(string x)
 
         } while (flag == true);
 ```
-### Case 1
-https://github.com/Loxtech/BilSynTjekker
-### Case 2
+
+### Case 2 github
 https://github.com/Loxtech/TecSearchApp
+### Case 2 Eksempler
+```csharp
+public static bool TeacherNameCheck(string teacherName)
+        {
+            if (teacherName == "niels olesen" 
+                || teacherName == "flemming sørensen" 
+                || teacherName == "peter lindenskov" 
+                || teacherName == "henrik poulsen")
+            {
+                return true;
+            }
+            else 
+                return false;
+        }
+```
+```csharp
+public enum Options
+    {
+        Teacher,
+        Student,
+        Course
+    }
+```
+```csharp
+
+```
+```csharp
+
+```
