@@ -67,10 +67,9 @@ internal class Bil
 }
 ```
 ```csharp
-Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
+        Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
         Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
 
-        // Samme to biler indsat i et array for at kunne måle brugerindput imod dem
         Bil[] fejlbiler = new Bil[2];
         fejlbiler[0] = Fiat;
         fejlbiler[1] = Alfa;
