@@ -72,6 +72,7 @@ internal class Bil
     }
 }
 ```
+</details>
 ```csharp
 Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
 Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
@@ -81,7 +82,7 @@ fejlbiler[0] = Fiat;
 fejlbiler[1] = Alfa;
 ```
 ```csharp
-</details>
+
 
 if (årForskel >= 5)
 {
