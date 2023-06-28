@@ -81,7 +81,7 @@ fejlbiler[0] = Fiat;
 fejlbiler[1] = Alfa;
 ```
 ```csharp
-<details>
+</details>
 
 if (årForskel >= 5)
 {
