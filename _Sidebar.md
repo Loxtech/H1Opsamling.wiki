@@ -1,4 +1,4 @@
-### [Home](https://github.com/Loxtech/H1Opsamling/wiki/!-H1-Opsamling)
+### [Home](https://github.com/Loxtech/H1Opsamling/wiki)
 
 ### [Studieteknik](https://github.com/Loxtech/H1Opsamling/wiki/Studieteknik)
 
