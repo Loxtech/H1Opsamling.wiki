@@ -70,29 +70,29 @@ internal class Bil
 }
 ```
 ```csharp
-        Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
-        Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
+Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
+Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
 
-        Bil[] fejlbiler = new Bil[2];
-        fejlbiler[0] = Fiat;
-        fejlbiler[1] = Alfa;
+Bil[] fejlbiler = new Bil[2];
+fejlbiler[0] = Fiat;
+fejlbiler[1] = Alfa;
 ```
 ```csharp
-        if (årForskel >= 5)
-        {
-            if (datoForskel.Days >= 730)
-            {
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-        }
-        else
-        {
-            return false;
-        }
+if (årForskel >= 5)
+{
+    if (datoForskel.Days >= 730)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
+}
+else
+{
+    return false;
+}
 ```
 ```csharp
 public static bool TjekTegn(string x)
@@ -121,24 +121,24 @@ public static bool FejlTjek(string x)
     }
 ```
 ```csharp
-            Console.WriteLine("Vil du søge igen? [y/n]");
-            bool FejlTjek;
-            do
-            {
-                string Igen = Console.ReadLine().ToLower();
-                FejlTjek = Udregninger.FejlTjek(Igen);
-                if (FejlTjek == false)
-                {
-                    Console.WriteLine("Indput venligst y for Ja eller n for Nej");
-                }
-                else if (Igen == "y")
-                {
-                    Console.Clear();
-                }
-                else if (Igen == "n")
-                {
-                    flag = false;
-                }
+Console.WriteLine("Vil du søge igen? [y/n]");
+bool FejlTjek;
+do
+{
+    string Igen = Console.ReadLine().ToLower();
+    FejlTjek = Udregninger.FejlTjek(Igen);
+    if (FejlTjek == false)
+    {
+        Console.WriteLine("Indput venligst y for Ja eller n for Nej");
+    }
+    else if (Igen == "y")
+    {
+        Console.Clear();
+    }
+    else if (Igen == "n")
+    {
+        flag = false;
+    }
             } while (FejlTjek == false);
 
 
@@ -169,10 +169,42 @@ public enum Options
         Student,
         Course
     }
+
+Options a = Options.Teacher;
+        Options b = Options.Student;
+        Options c = Options.Course;
 ```
 ```csharp
-
-```
-```csharp
-
+string[][] multiArray = new string[3][];
+        multiArray[0] = new string[4] {
+                   "Niels Olesen",
+                   "Flemming Sørensen",
+                   "Peter Lindenskov",
+                   "Henrik Poulsen" };
+        multiArray[1] = new string[16] {
+                   "Alexander Thamdrup",
+                   "Allan Gawron",
+                   "Darab Haqnazar",
+                   "Felix Berger",
+                   "Jamie El-Dessouky",
+                   "Jeppe Pedersen",
+                   "Joseph Holland-Hale",
+                   "Kamil Kulpa",
+                   "Loke Bendtsen",
+                   "Mark Larsen",
+                   "Niklas Jensen",
+                   "Rasmus Hjorth",
+                   "Sammy Damiri",
+                   "Thomas Holmberg",
+                   "Tobias Besser",
+                   "Tobias Larsen" };
+        multiArray[2] = new string[7]{
+                   "Studieteknik",
+                   "Grundlæggende Programmering",
+                   "Database Programmering",
+                   "OOP",
+                   "Computerteknologi",
+                   "Clientside Programmering",
+                   "Netværk"
+        };
 ```
