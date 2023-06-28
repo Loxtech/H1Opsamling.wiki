@@ -53,6 +53,9 @@ d. Metoder
 ### Case 1 github
 https://github.com/Loxtech/BilSynTjekker
 ### Case 1 Eksempler
+<details>
+<summary>Class</summary>
+
 ```csharp
 internal class Bil
 {
@@ -78,6 +81,8 @@ fejlbiler[0] = Fiat;
 fejlbiler[1] = Alfa;
 ```
 ```csharp
+<details>
+
 if (årForskel >= 5)
 {
     if (datoForskel.Days >= 730)
