@@ -54,7 +54,7 @@ d. Metoder
 https://github.com/Loxtech/BilSynTjekker
 ### Case 1 Eksempler
 <details>
-<summary>Class</summary>
+<summary>Opretter klasse</summary>
 
 ```csharp
 internal class Bil
@@ -73,6 +73,10 @@ internal class Bil
 }
 ```
 </details>
+
+<details>
+<summary>Instanser</summary>
+
 ```csharp
 Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
 Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
@@ -81,9 +85,12 @@ Bil[] fejlbiler = new Bil[2];
 fejlbiler[0] = Fiat;
 fejlbiler[1] = Alfa;
 ```
+</details>
+
+<details>
+<summary>If sætning</summary>
+
 ```csharp
-
-
 if (årForskel >= 5)
 {
     if (datoForskel.Days >= 730)
@@ -100,6 +107,11 @@ else
     return false;
 }
 ```
+</details>
+
+<details>
+<summary>Metoder</summary>
+
 ```csharp
 public static bool TjekTegn(string x)
     {
@@ -126,6 +138,11 @@ public static bool FejlTjek(string x)
         return false;
     }
 ```
+</details>
+
+<details>
+<summary>Bruger Input med fejltjek</summary>
+
 ```csharp
 Console.WriteLine("Vil du søge igen? [y/n]");
 bool FejlTjek;
@@ -147,10 +164,16 @@ do
     }
 } while (FejlTjek == false);
 ```
+</details>
+
+
 
 ### Case 2 github
 https://github.com/Loxtech/TecSearchApp
 ### Case 2 Eksempler
+<details>
+<summary>Metode til tjek af bruger input</summary>
+
 ```csharp
 public static bool TeacherNameCheck(string teacherName)
         {
@@ -165,6 +188,11 @@ public static bool TeacherNameCheck(string teacherName)
                 return false;
         }
 ```
+</details>
+
+<details>
+<summary>Enums</summary>
+
 ```csharp
 public enum Options
     {
@@ -177,6 +205,11 @@ Options a = Options.Teacher;
         Options b = Options.Student;
         Options c = Options.Course;
 ```
+</details>
+
+<details>
+<summary>multidimensionelt array</summary>
+
 ```csharp
 string[][] multiArray = new string[3][];
         multiArray[0] = new string[4] {
@@ -211,3 +244,4 @@ string[][] multiArray = new string[3][];
                    "Netværk"
         };
 ```
+</details>
