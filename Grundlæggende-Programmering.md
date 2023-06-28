@@ -139,10 +139,7 @@ do
     {
         flag = false;
     }
-            } while (FejlTjek == false);
-
-
-        } while (flag == true);
+} while (FejlTjek == false);
 ```
 
 ### Case 2 github
