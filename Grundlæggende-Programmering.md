@@ -75,7 +75,7 @@ internal class Bil
         fejlbiler[1] = Alfa;
 ```
 ```csharp
-if (årForskel >= 5)
+        if (årForskel >= 5)
         {
             if (datoForskel.Days >= 730)
             {
@@ -116,6 +116,30 @@ public static bool FejlTjek(string x)
         }
         return false;
     }
+```
+```csharp
+            Console.WriteLine("Vil du søge igen? [y/n]");
+            bool FejlTjek;
+            do
+            {
+                string Igen = Console.ReadLine().ToLower();
+                FejlTjek = Udregninger.FejlTjek(Igen);
+                if (FejlTjek == false)
+                {
+                    Console.WriteLine("Indput venligst y for Ja eller n for Nej");
+                }
+                else if (Igen == "y")
+                {
+                    Console.Clear();
+                }
+                else if (Igen == "n")
+                {
+                    flag = false;
+                }
+            } while (FejlTjek == false);
+
+
+        } while (flag == true);
 ```
 ### Case 1
 https://github.com/Loxtech/BilSynTjekker
