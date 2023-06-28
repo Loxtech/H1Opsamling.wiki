@@ -66,6 +66,49 @@ internal class Bil
     }
 }
 ```
+```csharp
+if (årForskel >= 5)
+        {
+            if (datoForskel.Days >= 730)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        else
+        {
+            return false;
+        }
+```
+```csharp
+public static bool TjekTegn(string x)
+    {
+        try
+        {
+            string[] datoSplit = x.Split('.');
+            string dag = datoSplit[0];
+            string måned = datoSplit[1];
+            string år = datoSplit[2];
+            return true;
+        }
+        catch (Exception)
+        {
+            return false;
+        }
+    }
+
+public static bool FejlTjek(string x)
+    {
+        if (x == "y" || x == "n")
+        {
+            return true;
+        }
+        return false;
+    }
+```
 ### Case 1
 https://github.com/Loxtech/BilSynTjekker
 ### Case 2
