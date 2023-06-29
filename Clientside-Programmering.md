@@ -1,28 +1,137 @@
 ## Målpinde
 <details>
 <summary>2. Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.</summary>
-![client_server](https://github.com/Loxtech/H1Opsamling/assets/119638420/8f16092a-f420-4a16-9eb7-cb62c9714242)
+
+<details>
+<summary>Client-Server modellen</summary>
+
+### Client-server modellen
+Når en bruger f.eks. går ind på en hjemmeside bliver der sendt en request fra en webpage til serveren som hjemmeside får sine informationer herfra sendes et response tilbage som lade siden loade på brugerens computer.
+Det handler altså om at opdele arbejdsbyrden mellem service udbyderne(servers) og klienten(webpage).
+![Client-server-model svg](https://github.com/Loxtech/H1Opsamling/assets/119638420/92218052-ddc9-4eec-9c94-68d1f00b7ff3)
+</details>
+
+<details>
+<summary>HTTP-Protokollen</summary>
+
+### HTTP-Protokollen
+Hyper Text Transfer Protocol er en protokol som er til for at hente ressourcer så som html og css dokumenter til at loade hjemmesider. Det er en application lager protokol som er sendt over TCP og kan derfor ikke kun hente HTTP dokumenter men også ting så som scripts, videoer osv.
+![fetching_a_page](https://github.com/Loxtech/H1Opsamling/assets/119638420/c11e6729-06d4-4b1f-94df-163b536bfcc2)
+</details>
 
 </details>
 
 <details>
 <summary>3. Lærlingen kan anvende grundlæggende HTML struktur og semantik.</summary>
 
+```html
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+```
+```html
+<div class="left">
+                <h1>
+                    The band - Live
+                </h1><br>
+                <div class="text">
+                    <p>
+                        Musik skal opleves, og allerhelst live. Vi er booket til at spille koncerter en række steder
+                        rundt omkring i Danmark i den kommende tid. Vi planlægger en skandinavisk turné i foråret 2019.
+                        Vi offentliggør løbende datoerne i løbet af efteråret. Følg med her på hjemmesiden eller på
+                        vores facebook-side.
+                    </p><br>
+                    <h3>Bookede koncerter</h3>
+                    <p>
+                        Roskilde hallerne - 26 september 2018 <br>
+                        Kolding Musikhus - 4 oktober 2018 <br>
+                        Aalborg Koncertus - 23 oktober 2018 <br>
+                        Tobakken, Esberg - 12 november 2018 <br>
+                        Ringsted Kongrescenter - 27 november 2018 <br>
+                        Tømmerup Hallem, Kalundborg - 12 december 2018
+                    </p><br>
+
+                </div>
+
+            </div>
+```
 </details>
 
 <details>
 <summary>4. Lærlingen kan anvende lister, links, billeder samt tabeller.</summary>
 
+```html
+<header class="page-head">
+            <a href="./index.html">
+                <img class="logo" src="./img/the_band_logo_header.png">
+            </a>
+            <nav class="nav-bar">
+                <a href="./medlemmer.html" class="nav-item">Medlemmer</a>
+                <a href="./live.html" class="nav-item">Live</a>
+                <a href="./merchandise.html" class="nav-item">Merchandise</a>
+                <a href="./info.html" class="nav-item">Info</a>
+            </nav>
+        </header>
+```
 </details>
 
 <details>
 <summary>5. Lærlingen kan anvende HTML formularer.</summary>
+
+```html
+<form action="" method="get">
+                    <table class="formtable" border="0">
+                      <tr>
+                        <td><label for="Navn">Fulde navn:</label></td>
+                        <td><input required type="text" name="Navn" id="Navn" placeholder="Ex. Jones Johnson..."></td>
+                      </tr>
+                      <tr>
+                        <td><label for="Email">Email:</label></td>
+                        <td><input required type="email" name="Email" id="Email" placeholder="Ex. example@mail.com..."></td>
+                      </tr>
+                      <tr>
+                        <td><label for="Question">Spørgsmål:</label></td>
+                        <td><textarea style="resize: none;" required name="Question" id="Question"
+                            placeholder="What is your question?..." cols="30" rows="10"></textarea></td>
+                      </tr>
+                      <tr>
+                        <td class="submit"><button type="submit">Send</button></td>
+                        <td class="cancel"><button type="reset" >Cancel</button></td>
+                      </tr>
+                    </table>
+                  </form>
+```
 
 </details>
 
 <details>
 <summary>6. Lærlingen kan anvende CSS selectors.</summary>
 
+```css
+.wrapper{
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.page-head{
+    height: 220px;
+    background-image: url(../img/banner.jpg);
+    background-size: cover;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0 40px 0;
+}
+```
 </details>
 
 ## Beskrivelse
