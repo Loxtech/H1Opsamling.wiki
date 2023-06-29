@@ -33,13 +33,13 @@ CREATE TABLE Course (
 	CourseName nvarchar(50) NOT NULL,
 	CourseTeacher int FOREIGN KEY REFERENCES Teacher(TeacherID)
 ```
+![Diagram](https://github.com/Loxtech/H1Opsamling/assets/119638420/715c8194-763f-474f-bc5f-72eb4749b69e)
+
 </details>
 
 <details>
 <summary>
-4. Eleven kan anvende relationstyperne 1:mange, mange:mange og 1:1 med tilhørende nøgler.
-5. Eleven kan implementere konsistenskrav, referenceintegritet, relationer og forskellige constraints.
-</summary>
+4. Eleven kan anvende relationstyperne 1:mange, mange:mange og 1:1 med tilhørende nøgler.</summary>
 
 ```sql
 --- Opretter en tabel med flere slags relationer
@@ -50,9 +50,63 @@ CourseID int FOREIGN KEY REFERENCES Course(CourseID),
 ```
 </details>
 
-6. Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.
-7. Eleven kan oprette og slette en database.
-8. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
+<details>
+<summary>5. Eleven kan implementere konsistenskrav, referenceintegritet, relationer og forskellige constraints.</summary>
+
+```sql
+--- Opretter table med forskellige constraints, så som primary/foreign key, NOT NULL og referencer
+CREATE TABLE Course (
+	CourseID int IDENTITY(1,1) PRIMARY KEY,
+	CourseName nvarchar(50) NOT NULL,
+	CourseTeacher int FOREIGN KEY REFERENCES Teacher(TeacherID)
+```
+</details>
+
+<details>
+<summary>6. Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.</summary>
+
+```sql
+--- Querys for at udskrive elever for valgte fag, bruger flere tabeller
+	SELECT
+	CONCAT(S.FirstName, ' ', S.Lastname) AS 'Elever Tilmeldt til Grundlæggende programmering'
+FROM Enrollment AS E
+	JOIN Student AS S ON E.StudentID = S.StudentID 
+	JOIN Course AS C ON E.CourseID = C.CourseID AND C.CourseName = 'Grundlæggende programmering'
+	ORDER BY S.StudentID ASC
+```
+</details>
+
+<details>
+<summary>7. Eleven kan oprette og slette en database.</summary>
+
+```sql
+--- Tjekker om en database med navnet TEC allerede eksister, hvis den gør bliver den slettet
+use master;
+if DB_ID ('TEC') is not null
+BEGIN
+drop database [TEC];
+END;
+
+--- Laver databasen med navnet TEC
+create database [TEC];
+go
+use [TEC];
+```
+</details>
+
+<details>
+<summary>8. Eleven kan oprette Views og begrunde sikkerhedsaspektet.</summary>
+
+```sql
+CREATE VIEW teachernames AS
+SELECT teacherFirstName, teacherLastName, 
+FROM teachers
+WHERE status='TN';
+```
+### Brugbarhed og Sikkerhed
+Views kan simplificere outputtet til en end-user og dermed formindske chancen for at de bliver forvirret.  
+Udover det er views også med til en slags sikkerhed da de forhindre brugere i at se at info fra et table.
+</details>
 
 ## Beskrivelse
 Database programmering gik ud på at stifte kendskab med SQL (MSSQL).  
