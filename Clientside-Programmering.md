@@ -1,10 +1,29 @@
 ## Målpinde
+<details>
+<summary>2. Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.</summary>
+![client_server](https://github.com/Loxtech/H1Opsamling/assets/119638420/8f16092a-f420-4a16-9eb7-cb62c9714242)
 
-2. Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.
-3. Lærlingen kan anvende grundlæggende HTML struktur og semantik.
-4. Lærlingen kan anvende lister, links, billeder samt tabeller.
-5. Lærlingen kan anvende HTML formularer.
-6. Lærlingen kan anvende CSS selectors.
+</details>
+
+<details>
+<summary>3. Lærlingen kan anvende grundlæggende HTML struktur og semantik.</summary>
+
+</details>
+
+<details>
+<summary>4. Lærlingen kan anvende lister, links, billeder samt tabeller.</summary>
+
+</details>
+
+<details>
+<summary>5. Lærlingen kan anvende HTML formularer.</summary>
+
+</details>
+
+<details>
+<summary>6. Lærlingen kan anvende CSS selectors.</summary>
+
+</details>
 
 ## Beskrivelse
 Clientside Programmering handlede om at lave en hjemmeside ved hjælp af både html og css til styling
