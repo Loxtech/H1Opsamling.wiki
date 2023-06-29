@@ -1,9 +1,55 @@
 ## Målpinde
-1. Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.
-2. Eleven kan anvende INSERT, UPDATE, DELETE til at foretage manipulationer af en tabel.
-3. Eleven kan oprette, redigere og slette tabeller samt dokumentere vha. E/R-diagram.
+<details>
+<summary>1. Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.</summary>
+
+```sql
+--- Query for hvor mange elever der er tilmeldt fag
+SELECT E.CourseID AS 'Course', COUNT(*) AS 'Antal Elever' FROM Enrollment AS E
+JOIN Course AS C ON E.CourseID = C.CourseID 
+GROUP BY E.CourseID ORDER BY COUNT(*);
+```
+</details>
+
+<details>
+<summary>2. Eleven kan anvende INSERT, UPDATE, DELETE til at foretage manipulationer af en tabel.</summary>
+
+```sql
+--- Indsætter værdier i "course" table
+INSERT INTO Course (CourseName, CourseTeacher)
+VALUES          ('Grundlæggende programmering', 1),
+		('Database programmering', 1),
+		('Studieteknik', 1),
+		('Clientside programmering', 2);
+```
+</details>
+
+<details>
+<summary>3. Eleven kan oprette, redigere og slette tabeller samt dokumentere vha. E/R-diagram.</summary>
+
+```sql
+--- Opretter table "course"
+CREATE TABLE Course (
+	CourseID int IDENTITY(1,1) PRIMARY KEY,
+	CourseName nvarchar(50) NOT NULL,
+	CourseTeacher int FOREIGN KEY REFERENCES Teacher(TeacherID)
+```
+</details>
+
+<details>
+<summary>
 4. Eleven kan anvende relationstyperne 1:mange, mange:mange og 1:1 med tilhørende nøgler.
 5. Eleven kan implementere konsistenskrav, referenceintegritet, relationer og forskellige constraints.
+</summary>
+
+```sql
+--- Opretter en tabel med flere slags relationer
+CREATE TABLE Enrollment (
+TildmeldingID int IDENTITY(1,1) PRIMARY KEY,
+StudentID int FOREIGN KEY REFERENCES Student(StudentID),
+CourseID int FOREIGN KEY REFERENCES Course(CourseID),
+```
+</details>
+
 6. Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.
 7. Eleven kan oprette og slette en database.
 8. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
