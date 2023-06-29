@@ -1,16 +1,143 @@
 ## Målpinde
-1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
-2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
-3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
-4. Eleven kan erklære og anvende simple metoder.
-5. Eleven kan diagrammere sit arbejde.  
-6. Eleven kan benytte forskellige kontrolstrukturer.  
-7. Eleven kan erklære og bruge variable samt konstanter.
-8. Eleven kan redegøre for brugen af kodekommentar.  
-9. Eleven kan versionsstyre sit arbejde.  
-10. Eleven kan benytte et debugging-værktøj.  
-11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
-12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+<details>
+<summary>1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.</summary>
+
+![Skærmbillede 2023-06-29 130014](https://github.com/Loxtech/H1Opsamling/assets/119638420/06edf5b6-50ea-40b5-bf22-cc06cbfc3ea5)
+</details>
+
+<details>
+<summary>2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.</summary>
+
+</details>
+
+<details>
+<summary>3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.</summary>
+
+### Enkelt
+```csharp
+Bil Fiat = new Bil("Fiat", "Punto", 2010, "");
+Bil Alfa = new Bil("Alfa Romeo", "Giulia", 2019, "");
+
+Bil[] fejlbiler = new Bil[2];
+fejlbiler[0] = Fiat;
+fejlbiler[1] = Alfa;
+```
+### Multi
+```csharp
+string[][] multiArray = new string[3][];
+        multiArray[0] = new string[4] {
+                   "Niels Olesen",
+                   "Flemming Sørensen",
+                   "Peter Lindenskov",
+                   "Henrik Poulsen" };
+        multiArray[1] = new string[16] {
+                   "Alexander Thamdrup",
+                   "Allan Gawron",
+                   "Darab Haqnazar",
+                   "Felix Berger",
+                   "Jamie El-Dessouky",
+                   "Jeppe Pedersen",
+                   "Joseph Holland-Hale",
+                   "Kamil Kulpa",
+                   "Loke Bendtsen",
+                   "Mark Larsen",
+                   "Niklas Jensen",
+                   "Rasmus Hjorth",
+                   "Sammy Damiri",
+                   "Thomas Holmberg",
+                   "Tobias Besser",
+                   "Tobias Larsen" };
+        multiArray[2] = new string[7]{
+                   "Studieteknik",
+                   "Grundlæggende Programmering",
+                   "Database Programmering",
+                   "OOP",
+                   "Computerteknologi",
+                   "Clientside Programmering",
+                   "Netværk"
+        };
+```
+</details>
+
+<details>
+<summary>4. Eleven kan erklære og anvende simple metoder.</summary>
+
+### Eksempel 1
+```csharp
+public static bool FejlTjek(string x)
+    {
+        if (x == "y" || x == "n")
+        {
+            return true;
+        }
+        return false;
+    }
+```
+```csharp
+FejlTjek = Udregninger.FejlTjek(x);
+```
+### Eksempel 2
+```csharp
+public static bool CriteriaCheck(string criteria)
+        {
+            if (criteria == "1" 
+                || criteria == "2" 
+                || criteria == "3" 
+                || criteria == "4")
+            {
+                return true;
+            }
+            else
+                return false;
+
+        }
+```
+```csharp
+ bool criteriaCheck = CustomClasses.CriteriaCheck(answer);
+            if (criteriaCheck == true)
+            {}
+```
+</details>
+
+<details>
+<summary>5. Eleven kan diagrammere sit arbejde.</summary>
+
+</details>
+
+<details>
+<summary>6. Eleven kan benytte forskellige kontrolstrukturer.</summary>
+
+</details>
+
+<details>
+<summary>7. Eleven kan erklære og bruge variable samt konstanter.</summary>
+
+</details>
+
+<details>
+<summary>8. Eleven kan redegøre for brugen af kodekommentar.</summary>
+
+</details>
+
+<details>
+<summary>9. Eleven kan versionsstyre sit arbejde.</summary>
+
+</details>
+
+<details>
+<summary>10. Eleven kan benytte et debugging-værktøj.</summary>
+
+</details>
+
+<details>
+<summary>11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.</summary>
+
+</details>
+
+<details>
+<summary>12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.</summary>
+
+</details>
 
 ## Beskrivelse
 Grundlæggende programmering gik ud på at stifte kendskab til de basale former for programmering i C#. De basale termer er listet under Teori. Vi sluttet hver uge med en Case opgave som skulle sammensætte store dele af ugens teori i en opgave.
