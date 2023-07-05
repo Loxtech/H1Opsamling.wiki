@@ -5,10 +5,7 @@
 ![Skærmbillede 2023-06-29 130014](https://github.com/Loxtech/H1Opsamling/assets/119638420/06edf5b6-50ea-40b5-bf22-cc06cbfc3ea5)
 </details>
 
-<details>
-<summary>2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.</summary>
-
-</details>
+2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.
 
 <details>
 <summary>3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.</summary>
