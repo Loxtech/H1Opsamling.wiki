@@ -9,5 +9,5 @@
 Netværk var lidt specielt i det vi ikke fik konkrete målpinde da vores lærer var i gang med at ændre hvordan netværk tages på programmerings linjen. så i stedet for at vi udelukkende fokuseret på cisco materiale brugte vi en stor del af tiden på at kigge på sockets og at få flere computere til at kommunikere med hinanden i stedet for bare at have client og server på samme maskine.
 
 ## Opgaver og Eksempler
-https://github.com/Loxtech/Hackerman-Blazor
+https://github.com/Loxtech/Hackerman-Blazor   
 https://github.com/Loxtech/SocketProgramming
