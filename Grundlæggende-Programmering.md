@@ -99,14 +99,38 @@ public static bool CriteriaCheck(string criteria)
 ```
 </details>
 
-<details>
-<summary>5. Eleven kan diagrammere sit arbejde.</summary>
-
-</details>
+5. Eleven kan diagrammere sit arbejde.
 
 <details>
 <summary>6. Eleven kan benytte forskellige kontrolstrukturer.</summary>
 
+```csharp
+bool SynTjek = Udregninger.DatoSplit(SidstSynet, Årgang);
+                    if (SynTjek == true)
+                    {
+                        Console.WriteLine("Bilen skal til syn");
+                        break;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Bilen skal ikke synes");
+                        break;
+                    }
+```
+```csharp
+switch(svar) 
+{
+  case x:
+
+    break;
+  case y:
+
+    break;
+  default:
+
+    break;
+}
+```
 </details>
 
 <details>
@@ -114,29 +138,47 @@ public static bool CriteriaCheck(string criteria)
 
 </details>
 
-<details>
-<summary>8. Eleven kan redegøre for brugen af kodekommentar.</summary>
+8. Eleven kan redegøre for brugen af kodekommentar.
 
-</details>
+9. Eleven kan versionsstyre sit arbejde.
 
-<details>
-<summary>9. Eleven kan versionsstyre sit arbejde.</summary>
+10. Eleven kan benytte et debugging-værktøj.
 
-</details>
+11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.
 
-<details>
-<summary>10. Eleven kan benytte et debugging-værktøj.</summary>
-
-</details>
-
-<details>
-<summary>11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.</summary>
-
-</details>
 
 <details>
 <summary>12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.</summary>
 
+```csharp
+ public class Methods
+    {
+
+        public int addition(int x, int y)
+        {   
+            return x + y;
+        }
+        public double addition(double x, double y)
+        {
+            return x + y;
+        }
+
+        public static void numOrText(int x) 
+        {
+            
+            Console.WriteLine($"{x} is a whole number");
+        }
+        public static void numOrText(double x)
+        {
+
+            Console.WriteLine($"{x} is a decimal number");
+        }
+        public static void numOrText(string x)
+        {
+            Console.WriteLine($"{x} is a string");
+        }
+    }
+```
 </details>
 
 ## Beskrivelse
@@ -154,19 +196,11 @@ a. Constructor
 b. Fields/properties  
 c. Konstanter  
 d. Metoder  
-7. Static
 
 ### GitHub
 1. Source control
 2. Push, Pull, Commit
 3. Branching
-
-### Custom types
-1. Struct
-2. Enum
-3. Interface
-4. Records
-5. Generics
 
 ### Kode kommentering.
 ### Debug Vsiual Studio
