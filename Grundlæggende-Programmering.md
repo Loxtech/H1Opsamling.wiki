@@ -475,7 +475,7 @@ public class Navn
     public int InputCounter()
     {
         // Returværdi:
-        // [return] [returværdi]
+        // [return] [returværdi].[field]
         return _input.Length;
     }
 
