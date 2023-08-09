@@ -404,7 +404,7 @@ string[][] multiArray = new string[3][];
 ```
 </details>
 
-## Oprettelse og Instantiering af klasse
+## Grunddefination for klasse, konstructor og klasse
 <details>
 <summary> Instantiering af klasse</summary>
 
@@ -433,7 +433,16 @@ namespace ConsoleApp1
 
             // Udskrivning til consol:
             // [klasse.metode(variable-navn.metode())]
-            Console.WriteLine(navn.InputCounter()); 
+            Console.WriteLine(navn.InputCounter());
+
+            // Brugerinputsværdi:
+            // [type] [variable-navn] [=] [klasse.metode()]
+            string navnMedTal = Console.ReadLine();
+
+            // Udskrivning til konsol:
+            // [klasse.metode(klasse.metode(parameter))]
+            Console.WriteLine(Navn.LetterOnlyCounter(navnMedTal)); 
+
         }
     }
 }
@@ -462,14 +471,23 @@ public class Navn
     }
 
     // Metode:
-    // [Access modifier] [retur-type] [metode navn] [("input type og inputparameter")]
+    // [Access modifier] [retur-type] [metode-navn] [()]
     public int InputCounter()
     {
         // Returværdi:
         // [return] [returværdi]
         return _input.Length;
     }
-}
 
+    // Metode:
+    // [Access modifier] [[static]] [retur-type] [metode navn] [(input type og inputparameter-navn)]
+    public static int LetterOnlyCounter(string input)
+    {
+        // Returværdi
+        // [return] [inputparameter-navn].[metode-navn(struct.metode)]
+        return input.Count(Char.IsLetter);
+    }
+
+}
 ```
 </details>
