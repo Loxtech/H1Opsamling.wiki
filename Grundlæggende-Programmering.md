@@ -420,7 +420,7 @@ namespace ConsoleApp1
     {
 
         // "Main" metode:
-        // [Modifier] [retur-type] [metode navn] [(argumenter)]
+        // [[Static]] [retur-type] [metode navn] [(argumenter)]
         static void Main(string[] args)
         {
             // Brugerinputsværdi:
@@ -428,7 +428,7 @@ namespace ConsoleApp1
             string input = Console.ReadLine();
 
             // Instansering af class:
-            // [type] [variable-navn] [=] [new operator] [type(parameter)]
+            // [type] [variable-navn] [=] [[new]] [type(parameter)]
             Navn navn = new Navn(input);
 
             // Udskrivning til consol:
