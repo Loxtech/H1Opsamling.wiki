@@ -403,3 +403,73 @@ string[][] multiArray = new string[3][];
         };
 ```
 </details>
+
+## Oprettelse og Instantiering af klasse
+<details>
+<summary> Instantiering af klasse</summary>
+
+```csharp
+// Namespace:
+// Namespace keyword et brugt til at deklare et scope der indeholder et set af relaterede objekter.
+// [namespace keyword] [namespace navn]
+namespace ConsoleApp1
+{
+    // Class: 
+    // [Access modifier] [type] [klasse navn]
+    public class Program
+    {
+
+        // "Main" metode:
+        // [Modifier] [retur-type] [metode navn] [(parameter)]
+        static void Main(string[] args)
+        {
+            // Brugerinputsværdi:
+            // [type] [variable-navn] [=] [klasse.metode()]
+            string input = Console.ReadLine();
+
+            // Instansering af class:
+            // [type] [variable-navn] [=] [new operator] [type(parameter)]
+            Navn navn = new Navn(input);
+
+            // Udskrivning til consol:
+            // [klasse.metode(variable-navn.metode())]
+            Console.WriteLine(navn.InputCounter()); 
+        }
+    }
+}
+```
+</details>
+
+<details>
+<summary> Oprettelse af klasse</summary>
+
+```csharp
+// Class:
+// [Access modifier] [type] og [klasse navn]
+public class Navn
+{
+    // Field:
+    // [Access modifer] [type] og [field navn].
+    private string _input;
+
+    // Constructor:
+    // [Access modifier] [constructor navn] [(type og parameter navn)]
+    public Navn(string input)
+    {
+        // Field input:
+        // [Field navn] [parameter navn]
+        _input = input;
+    }
+
+    // Metode:
+    // [Access modifier] [retur-type] [metode navn] [("input type og inputparameter")]
+    public int InputCounter()
+    {
+        // Returværdi:
+        // [return] [returværdi]
+        return _input.Length;
+    }
+}
+
+```
+</details>
