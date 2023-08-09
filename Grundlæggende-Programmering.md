@@ -420,7 +420,7 @@ namespace ConsoleApp1
     {
 
         // "Main" metode:
-        // [Modifier] [retur-type] [metode navn] [(parameter)]
+        // [Modifier] [retur-type] [metode navn] [(argumenter)]
         static void Main(string[] args)
         {
             // Brugerinputsværdi:
