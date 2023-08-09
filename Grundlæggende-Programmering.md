@@ -431,7 +431,7 @@ namespace ConsoleApp1
             // [type] [variable-navn] [=] [[new]] [type(parameter)]
             Navn navn = new Navn(input);
 
-            // Udskrivning til consol:
+            // Udskrivning til konsol:
             // [klasse.metode(variable-navn.metode())]
             Console.WriteLine(navn.InputCounter());
 
