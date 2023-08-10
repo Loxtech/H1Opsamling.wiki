@@ -8,6 +8,9 @@
 ## Beskrivelse
 Netværk var lidt specielt i det vi ikke fik konkrete målpinde da vores lærer var i gang med at ændre hvordan netværk tages på programmerings linjen. så i stedet for at vi udelukkende fokuseret på cisco materiale brugte vi en stor del af tiden på at kigge på sockets og at få flere computere til at kommunikere med hinanden i stedet for bare at have client og server på samme maskine.
 
+## Netværksopsætning
+![2023-08-10 09_46_03-Window](https://github.com/Loxtech/H1Opsamling/assets/119638420/22d92772-465d-44ee-be64-90773099b2aa)
+
 ## Opgaver og Eksempler
 https://github.com/Loxtech/Hackerman-Blazor   
 https://github.com/Loxtech/SocketProgramming
