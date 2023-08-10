@@ -130,10 +130,7 @@ switch(svar)
 ```
 </details>
 
-<details>
-<summary>7. Eleven kan erklære og bruge variable samt konstanter.</summary>
-
-</details>
+7. Eleven kan erklære og bruge variable samt konstanter.</summary>
 
 8. Eleven kan redegøre for brugen af kodekommentar.
 
