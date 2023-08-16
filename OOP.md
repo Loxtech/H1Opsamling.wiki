@@ -125,7 +125,7 @@ Koden er kun synlig i samme klasse
 Koden er kun synlig i samme klasse, eller en klasse der nedarver fra den originale klasse
 
 ### internal
-Koden er kun synlig i dens egen assembly 
+Koden er kun synlig i dens egen projekt 
 
 </details>
 
